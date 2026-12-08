@@ -107,8 +107,21 @@ main {
     justify-content: center;
 }
 
-/* 8. CARD */
 .card2 {
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    flex: 1 1 500px;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-fast);
+    border: 1px solid var(--border-color);
+}
+
+/* 8. CARD */
+.card {
     background-color: var(--white-) ;
     border-radius: 10px;
     box-shadow: var(--shadow-soft);
